@@ -42,10 +42,9 @@ Kịch bản trình bày ngắn gọn (khoảng 5 phút) về những bức xúc
 
 ## 4. Đề nghị với tổ dân phố
 
-1. Yêu cầu tháo dỡ các rào chắn, cổng rào tự phát và mái hiên, mái che cơi nới lấn ra đất hẻm công cộng, bảo đảm lối đi chung thông thoáng, đủ chiều cao cho thoát nạn và xe chữa cháy.
+1. Yêu cầu tháo dỡ, khôi phục lối đi chung thông thoáng, đủ chiều cao cho thoát nạn và xe chữa cháy — phân biệt rõ hai hẻm: tháo rào chắn ngang hẻm công cộng 1074/7 và tháo cổng rào tự phát ở hẻm 1074/3; đồng thời tháo mái hiên, mái che cơi nới lấn ra đất hẻm công cộng.
 2. Sắp xếp xe cộ, đồ đạc gọn gàng; không đậu xe qua đêm ngoài hẻm không người trông coi, không để đồ đạc bừa bãi gây mất an ninh và mỹ quan. Kiến nghị chủ nhà trọ sắp xếp xe cộ bảo đảm an ninh.
 3. Chấm dứt việc hát karaoke, dùng loa kéo gây tiếng ồn trong khu dân cư.
-4. Không che camera, không cản trở việc đi lại, không chửi bới hay xô xát; mọi mâu thuẫn giải quyết qua tổ dân phố và cơ quan có thẩm quyền.
 
 ## Kết
 
