@@ -304,6 +304,65 @@
     }
     .page-panel[hidden] { display: none; }
 
+    .guide-btn {
+      margin-left: auto;
+      border: 1px solid var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .guide-btn:hover { background: var(--primary); color: #fff; }
+    .guide-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.7);
+      z-index: 1100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .guide-modal[hidden] { display: none !important; }
+    .guide-panel {
+      background: var(--surface);
+      border-radius: var(--radius);
+      max-width: 860px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      box-shadow: var(--shadow);
+    }
+    .guide-head {
+      position: sticky;
+      top: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      z-index: 1;
+    }
+    .guide-close {
+      border: 0;
+      background: none;
+      font-size: 1.5rem;
+      line-height: 1;
+      cursor: pointer;
+      color: var(--muted);
+    }
+    .guide-close:hover { color: var(--danger); }
+    .guide-body { padding: 8px 24px 24px; font-size: 0.94rem; line-height: 1.6; }
+    .guide-body h2 { font-size: 1.15rem; margin: 18px 0 8px; }
+    .guide-body h3 { font-size: 1rem; margin: 14px 0 6px; }
+    .guide-body li { margin-bottom: 5px; }
+    .guide-body code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 0.86em; }
+
     .viol-groups {
       display: flex;
       flex-direction: column;
@@ -485,14 +544,15 @@
     <section class="meta-grid" id="meta-grid"></section>
 
     <div class="page-tabs" id="page-tabs">
-      <button class="page-tab-btn active" data-page="videos" id="ptab-videos">1. Video chứng cứ</button>
-      <button class="page-tab-btn" data-page="images" id="ptab-images">2. Hình ảnh</button>
-      <button class="page-tab-btn" data-page="violations" id="ptab-violations">3. Tổng hợp vi phạm</button>
+      <button class="page-tab-btn active" data-page="violations" id="ptab-violations">1. Tổng hợp vi phạm</button>
+      <button class="page-tab-btn" data-page="videos" id="ptab-videos">2. Video chứng cứ</button>
+      <button class="page-tab-btn" data-page="images" id="ptab-images">3. Hình ảnh</button>
+      <button class="guide-btn" id="guide-btn" onclick="openGuide()">📋 Hướng dẫn trình bày</button>
     </div>
 
-    <div class="page-panel" id="panel-videos">
+    <div class="page-panel" id="panel-videos" hidden>
       <div class="section-header" style="margin-top:8px">
-        <h2>1. Danh mục Video Chứng cứ (theo mốc thời gian)</h2>
+        <h2>2. Danh mục Video Chứng cứ (theo mốc thời gian)</h2>
         <div class="filter-bar" id="filter-bar"></div>
       </div>
       <div class="disclaimer" id="disclaimer" style="margin-bottom:16px"></div>
@@ -501,19 +561,29 @@
 
     <div class="page-panel" id="panel-images" hidden>
       <div class="section-header" style="margin-top:8px">
-        <h2>2. Hình ảnh</h2>
+        <h2>3. Hình ảnh</h2>
         <div class="filter-bar" id="image-tabs"></div>
       </div>
       <div class="gallery-intro" id="gallery-intro"></div>
       <section class="gallery-grid" id="gallery-grid"></section>
     </div>
 
-    <div class="page-panel" id="panel-violations" hidden>
+    <div class="page-panel" id="panel-violations">
       <div class="section-header" style="margin-top:8px">
-        <h2 id="violations-title">3. Tổng hợp các hành vi vi phạm</h2>
+        <h2 id="violations-title">1. Tổng hợp các hành vi vi phạm</h2>
       </div>
       <div class="gallery-intro" id="violations-note"></div>
       <section class="viol-groups" id="violations-groups"></section>
+    </div>
+  </div>
+
+  <div class="guide-modal" id="guide-modal" hidden onclick="if(event.target===this)closeGuide()">
+    <div class="guide-panel" role="dialog" aria-modal="true" aria-label="Hướng dẫn trình bày">
+      <div class="guide-head">
+        <strong>📋 Hướng dẫn trình bày với tổ dân phố</strong>
+        <button class="guide-close" onclick="closeGuide()" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="guide-body" id="guide-body">Đang tải nội dung...</div>
     </div>
   </div>
 
@@ -616,6 +686,51 @@
       pointers.clear();
       if (!lbVideo.hidden) { lbVideo.pause(); lbVideo.removeAttribute('src'); lbVideo.load(); }
     }
+
+    // Nút Hướng dẫn: tải & hiển thị file huong-dan-trinh-bay.md
+    const guideModal = document.getElementById('guide-modal');
+    const guideBody = document.getElementById('guide-body');
+    function mdToHtml(md) {
+      const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code>$1</code>');
+      let html = '', list = null;
+      const closeList = () => { if (list) { html += list === 'ul' ? '</ul>' : '</ol>'; list = null; } };
+      md.split('\n').forEach(line => {
+        const t = line.trim();
+        if (/^#{1,3}\s/.test(t)) {
+          closeList();
+          const n = t.match(/^#+/)[0].length;
+          html += `<h${n + 1}>${inline(t.replace(/^#+\s*/, ''))}</h${n + 1}>`;
+          return;
+        }
+        if (/^[-*]\s/.test(t)) {
+          if (list !== 'ul') { closeList(); html += '<ul>'; list = 'ul'; }
+          html += `<li>${inline(t.slice(2))}</li>`;
+          return;
+        }
+        if (/^\d+\.\s/.test(t)) {
+          if (list !== 'ol') { closeList(); html += '<ol>'; list = 'ol'; }
+          html += `<li>${inline(t.replace(/^\d+\.\s/, ''))}</li>`;
+          return;
+        }
+        closeList();
+        if (t) html += `<p>${inline(t)}</p>`;
+      });
+      closeList();
+      return html;
+    }
+    function openGuide() {
+      guideModal.hidden = false;
+      guideBody.textContent = 'Đang tải nội dung...';
+      fetch('huong-dan-trinh-bay.md')
+        .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(md => { guideBody.innerHTML = mdToHtml(md); })
+        .catch(() => {
+          guideBody.innerHTML = '<p>Không tải được file hướng dẫn trực tiếp. Mở tại <a href="huong-dan-trinh-bay.md" target="_blank">huong-dan-trinh-bay.md</a>.</p>';
+        });
+    }
+    function closeGuide() { guideModal.hidden = true; }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !guideModal.hidden) closeGuide(); });
     lb.addEventListener('wheel', (e) => {
       if (lbImg.hidden) return;
       e.preventDefault();
@@ -818,8 +933,8 @@
         images: document.getElementById('panel-images'),
         violations: document.getElementById('panel-violations'),
       };
-      document.getElementById('ptab-videos').textContent = `1. Video chứng cứ (${data.videos.length})`;
-      document.getElementById('ptab-images').textContent = `2. Hình ảnh (${data.related_images.total_images})`;
+      document.getElementById('ptab-videos').textContent = `2. Video chứng cứ (${data.videos.length})`;
+      document.getElementById('ptab-images').textContent = `3. Hình ảnh (${data.related_images.total_images})`;
 
       function switchPageTab(tab) {
         pageTabBtns.forEach(b => b.classList.toggle('active', b.dataset.page === tab));
@@ -833,8 +948,8 @@
       const vs = data.violations_summary;
       if (vs) {
         const totalViol = vs.groups.reduce((s, g) => s + g.items.length, 0);
-        document.getElementById('ptab-violations').textContent = `3. Tổng hợp vi phạm (${totalViol})`;
-        document.getElementById('violations-title').textContent = `3. ${vs.title}`;
+        document.getElementById('ptab-violations').textContent = `1. Tổng hợp vi phạm (${totalViol})`;
+        document.getElementById('violations-title').textContent = `1. ${vs.title}`;
         document.getElementById('violations-note').textContent = vs.note;
         const container = document.getElementById('violations-groups');
         container.innerHTML = vs.groups.map(g => `
