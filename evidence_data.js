@@ -42,229 +42,229 @@ window.EVIDENCE_DATA = {
     "summary": "Hàng xóm dựng mái bạt xám, đậu xe ô tô màu vàng (Honda Brio), đặt dày đặc chậu cây/hoa và xe máy ngay trên lối đi chung đối diện cổng sắt đen của Gia đình chủ nhà, gây thu hẹp và cản trở lưu thông.",
     "items": [
       {
-        "file_path": "assets/images/ban-do-khu-pho-9_hem-1074-7_rong-4m5-dai-30m.jpg",
+        "file_path": "assets/images/ban-do-khu-pho-9_hem-1074-7_rong-4m5-dai-30m.avif",
         "capture_date": null,
         "caption": "Bản đồ Khu phố 9, Phường Tân Tạo, TP.HCM — thể hiện Hẻm 1074/7 có chiều rộng 4,5m, chiều dài 30m.",
         "group": "ban-do"
       },
       {
-        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_01.jpg",
+        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_01.avif",
         "caption": "Góc trên cao: Ô tô vàng của Hàng xóm đậu dưới mái bạt xám, chậu hoa xếp kín lối đi chung.",
         "capture_date": "22/02/2026",
         "group": "hien-trang-22-02-2026"
       },
       {
-        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_02.jpg",
+        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_02.avif",
         "caption": "Góc trên cao: Ô tô vàng, xe máy, xe đạp điện và chậu cây chiếm dụng hẻm.",
         "capture_date": "22/02/2026",
         "group": "hien-trang-22-02-2026"
       },
       {
-        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_03.jpg",
+        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_03.avif",
         "caption": "Hiện trạng mái bạt xám, ô tô vàng và hàng chậu cây lấn chiếm lối đi chung vào ban đêm.",
         "capture_date": "22/02/2026",
         "group": "hien-trang-22-02-2026"
       },
       {
-        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_04.jpg",
+        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_04.avif",
         "caption": "Toàn cảnh từ trên cao khu vực lối đi chung bị chiếm dụng bởi ô tô và cây cảnh.",
         "capture_date": "22/02/2026",
         "group": "hien-trang-22-02-2026"
       },
       {
-        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_05.jpg",
+        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_05.avif",
         "caption": "Ô tô vàng và xe máy đậu chắn phần lớn bề ngang lối đi chung.",
         "capture_date": "22/02/2026",
         "group": "hien-trang-22-02-2026"
       },
       {
-        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_06.jpg",
+        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_06.avif",
         "caption": "Cận cảnh mái bạt và chậu hoa đặt sát đầu xe ô tô vàng.",
         "capture_date": "22/02/2026",
         "group": "hien-trang-22-02-2026"
       },
       {
-        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_07.jpg",
+        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_07.avif",
         "caption": "Góc nhìn từ trong cổng sắt của Gia đình chủ nhà: Ô tô vàng và hàng chậu cây chắn ngay trước cổng.",
         "capture_date": "22/02/2026",
         "group": "hien-trang-22-02-2026"
       },
       {
-        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_08.jpg",
+        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_08.avif",
         "caption": "Góc nhìn từ cổng nhà ra: Hàng chậu cây xếp dày đặc bao quanh ô tô vàng của Hàng xóm.",
         "capture_date": "22/02/2026",
         "group": "hien-trang-22-02-2026"
       },
       {
-        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_09.jpg",
+        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_09.avif",
         "caption": "Góc nhìn từ cổng nhà: Cả xe ô tô, mái bạt và bàn inox đặt sát tường lối đi chung.",
         "capture_date": "22/02/2026",
         "group": "hien-trang-22-02-2026"
       },
       {
-        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_10.jpg",
+        "file_path": "assets/images/22-02-2026_hien-trang-lan-chiem-hem_10.avif",
         "caption": "Cận cảnh các chậu cây cảnh đặt sát đầu xe ô tô vàng trên lối đi chung.",
         "capture_date": "22/02/2026",
         "group": "hien-trang-22-02-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_01.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_01.avif",
         "capture_date": "14/03/2026",
         "caption": "Mái bạt sọc xanh trắng, ghế và cây cảnh trong hẻm (21:20:30).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_02.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_02.avif",
         "capture_date": "14/03/2026",
         "caption": "Xe đạp và chậu cây cạnh bức tường có vết nứt (21:20:41).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_03.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_03.avif",
         "capture_date": "14/03/2026",
         "caption": "Bàn, ghế và chậu cây đặt trong hẻm (21:21:21).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_04.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_04.avif",
         "capture_date": "14/03/2026",
         "caption": "Mái bạt sọc xanh trắng, ghế và cây cảnh trong hẻm (21:21:27).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_05.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_05.avif",
         "capture_date": "14/03/2026",
         "caption": "Khu vực cổng song sắt có treo đồ, phía trước có nón lá và vật dụng (21:22:14).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_06.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_06.avif",
         "capture_date": "14/03/2026",
         "caption": "Xe máy phủ bạt, bàn ghế và chậu cây trong hẻm; trên tường có các tờ thông báo màu cam (21:22:56).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_07.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_07.avif",
         "capture_date": "14/03/2026",
         "caption": "Xe máy phủ bạt và các tờ thông báo màu cam trên tường (21:23:00).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_08.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_08.avif",
         "capture_date": "14/03/2026",
         "caption": "Xe máy, xe đạp và chậu cây trong hẻm (21:23:17).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_09.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_09.avif",
         "capture_date": "14/03/2026",
         "caption": "Các xe máy và xe đạp đậu cạnh tường (21:23:32).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_10.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_10.avif",
         "capture_date": "14/03/2026",
         "caption": "Xe đạp và chậu cây, chụp gần (21:23:42).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_11.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_11.avif",
         "capture_date": "14/03/2026",
         "caption": "Toàn cảnh: xe máy phủ bạt, bàn ghế, chậu cây và mái bạt sọc (21:24:15).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_12.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_12.avif",
         "capture_date": "14/03/2026",
         "caption": "Toàn cảnh: xe máy phủ bạt, bàn ghế, chậu cây và mái bạt sọc (21:24:20).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_13.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_13.avif",
         "capture_date": "14/03/2026",
         "caption": "Cột điện cạnh cổng; xe máy phủ bạt phía trong hẻm (21:24:58).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_14.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_14.avif",
         "capture_date": "14/03/2026",
         "caption": "Cột điện, lan can và giỏ hoa treo, chụp gần (21:25:14).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_15.jpg",
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_15.avif",
         "capture_date": "14/03/2026",
         "caption": "Cột điện, lan can và xe máy phủ bạt (21:25:19).",
         "group": "anh-14-03-2026"
       },
       {
-        "file_path": "assets/images/01-04-2026_anh-man-hinh-camera_01.png",
+        "file_path": "assets/images/01-04-2026_anh-man-hinh-camera_01.avif",
         "capture_date": "01/04/2026",
         "caption": "Ảnh chụp màn hình camera góc cao: có người ngồi ở bàn dưới mái che (đồng hồ camera 15:39:34).",
         "group": "anh-01-04-2026"
       },
       {
-        "file_path": "assets/images/01-04-2026_anh-man-hinh-camera_02.png",
+        "file_path": "assets/images/01-04-2026_anh-man-hinh-camera_02.avif",
         "capture_date": "01/04/2026",
         "caption": "Ảnh chụp màn hình camera, phóng to: người ngồi ở bàn, trên bàn có bìa hồ sơ màu xanh (ảnh chụp lúc 15:41:42).",
         "group": "anh-01-04-2026"
       },
       {
-        "file_path": "assets/images/01-04-2026_khu-vuc-hem-ban-dem_01.jpg",
+        "file_path": "assets/images/01-04-2026_khu-vuc-hem-ban-dem_01.avif",
         "capture_date": "01/04/2026",
         "caption": "Hẻm vào ban đêm, cuối hẻm có cổng song sắt; chậu cây đặt dọc lối đi (21:52:56).",
         "group": "anh-01-04-2026"
       },
       {
-        "file_path": "assets/images/01-04-2026_khu-vuc-hem-ban-dem_02.jpg",
+        "file_path": "assets/images/01-04-2026_khu-vuc-hem-ban-dem_02.avif",
         "capture_date": "01/04/2026",
         "caption": "Hẻm vào ban đêm, cuối hẻm có cổng song sắt; chậu cây đặt dọc lối đi (21:53:07).",
         "group": "anh-01-04-2026"
       },
       {
-        "file_path": "assets/images/01-04-2026_khu-vuc-hem-ban-dem_03.jpg",
+        "file_path": "assets/images/01-04-2026_khu-vuc-hem-ban-dem_03.avif",
         "capture_date": "01/04/2026",
         "caption": "Hẻm vào ban đêm, cuối hẻm có cổng song sắt; chậu cây đặt dọc lối đi (21:53:10).",
         "group": "anh-01-04-2026"
       },
       {
-        "file_path": "assets/images/04-04-2026_anh-man-hinh-camera_01.png",
+        "file_path": "assets/images/04-04-2026_anh-man-hinh-camera_01.avif",
         "capture_date": "04/04/2026",
         "caption": "Ảnh chụp màn hình camera: hai người đi xe máy dừng trước cổng (đồng hồ camera 09:20:25). Xem video VID-24.",
         "group": "anh-04-04-2026"
       },
       {
-        "file_path": "assets/images/khong-ro-ngay_cong-rao-1074-3_01.jpg",
+        "file_path": "assets/images/khong-ro-ngay_cong-rao-1074-3_01.avif",
         "capture_date": null,
         "caption": "Cổng rào tự phát ở hẻm 1074/3: khung sắt lưới B40 dựng chắn ngang hẻm, chậu cây và vật dụng đặt sát chân rào. Cổng rào có chiều cao giới hạn, gây mất an toàn thoát nạn/PCCC.",
         "group": "hien-trang-bo-sung"
       },
       {
-        "file_path": "assets/images/khong-ro-ngay_mai-hien-hem-cong_02.jpg",
+        "file_path": "assets/images/khong-ro-ngay_mai-hien-hem-cong_02.avif",
         "capture_date": null,
         "caption": "Mái hiên/mái bạt tự gắn trên phần đất hẻm công cộng, phía dưới đặt xe máy, xe đạp và phơi quần áo. Đã có yêu cầu tháo gỡ nhưng chưa được tháo gỡ.",
         "group": "hien-trang-bo-sung"
       },
       {
-        "file_path": "assets/images/22-12-2026_xe-may-ban-dem_01.jpg",
+        "file_path": "assets/images/22-12-2026_xe-may-ban-dem_01.avif",
         "capture_date": "22/12/2026",
         "caption": "Ảnh từ camera lúc 00:05:21 ngày 22/12/2026: xe máy và xe đạp đậu ngoài hẻm vào ban đêm, không có người trông coi. Tiềm ẩn nguy cơ mất an ninh trật tự (trộm cắp); kiến nghị chủ nhà trọ sắp xếp xe cộ bảo đảm an ninh.",
         "group": "hien-trang-bo-sung"
       },
       {
-        "file_path": "assets/images/23-12-2026_coi-noi-mai-che-khung-sat_01.jpg",
+        "file_path": "assets/images/23-12-2026_coi-noi-mai-che-khung-sat_01.avif",
         "capture_date": "23/12/2026",
         "caption": "Ảnh từ camera lúc 13:20:07 ngày 23/12/2026: hiện trạng nhà 1074/7/6 cơi nới phần mái che và bắt khung sắt ra phía hẻm. Ảnh hưởng đến công tác PCCC.",
         "group": "hien-trang-bo-sung"
       },
       {
-        "file_path": "assets/images/23-12-2026_xe-may-ban-dem_01.jpg",
+        "file_path": "assets/images/23-12-2026_xe-may-ban-dem_01.avif",
         "capture_date": "23/12/2026",
         "caption": "Ảnh từ camera cổng lúc 02:00:19 ngày 23/12/2026 (góc nhìn khác vào ban đêm): nhiều xe máy, xe đạp đậu dọc tường ngoài hẻm, không có người trông coi.",
         "group": "hien-trang-bo-sung"
       },
       {
-        "file_path": "assets/images/23-12-2026_xe-may-ban-ngay_01.jpg",
+        "file_path": "assets/images/23-12-2026_xe-may-ban-ngay_01.avif",
         "capture_date": "23/12/2026",
         "caption": "Ảnh từ camera cổng lúc 13:00:25 ngày 23/12/2026 (ban ngày, cùng góc nhìn): xe máy, xe đạp đậu dọc tường cùng nhiều đồ đạc để bừa bãi ngoài hẻm (tấm chắn, chậu cây, dây, đồ phơi) — việc để đồ đạc bừa bãi ảnh hưởng mỹ quan khu vực.",
         "group": "hien-trang-bo-sung"
@@ -861,9 +861,9 @@ window.EVIDENCE_DATA = {
               {
                 "group": "anh-01-04-2026",
                 "files": [
-                  "assets/images/01-04-2026_khu-vuc-hem-ban-dem_01.jpg",
-                  "assets/images/01-04-2026_khu-vuc-hem-ban-dem_02.jpg",
-                  "assets/images/01-04-2026_khu-vuc-hem-ban-dem_03.jpg"
+                  "assets/images/01-04-2026_khu-vuc-hem-ban-dem_01.avif",
+                  "assets/images/01-04-2026_khu-vuc-hem-ban-dem_02.avif",
+                  "assets/images/01-04-2026_khu-vuc-hem-ban-dem_03.avif"
                 ]
               }
             ]
@@ -876,7 +876,7 @@ window.EVIDENCE_DATA = {
               {
                 "group": "hien-trang-bo-sung",
                 "files": [
-                  "assets/images/23-12-2026_coi-noi-mai-che-khung-sat_01.jpg"
+                  "assets/images/23-12-2026_coi-noi-mai-che-khung-sat_01.avif"
                 ]
               }
             ]
@@ -898,8 +898,8 @@ window.EVIDENCE_DATA = {
               {
                 "group": "hien-trang-bo-sung",
                 "files": [
-                  "assets/images/22-12-2026_xe-may-ban-dem_01.jpg",
-                  "assets/images/23-12-2026_xe-may-ban-dem_01.jpg"
+                  "assets/images/22-12-2026_xe-may-ban-dem_01.avif",
+                  "assets/images/23-12-2026_xe-may-ban-dem_01.avif"
                 ]
               }
             ]
@@ -912,7 +912,7 @@ window.EVIDENCE_DATA = {
               {
                 "group": "hien-trang-bo-sung",
                 "files": [
-                  "assets/images/khong-ro-ngay_mai-hien-hem-cong_02.jpg"
+                  "assets/images/khong-ro-ngay_mai-hien-hem-cong_02.avif"
                 ]
               }
             ]
@@ -925,7 +925,7 @@ window.EVIDENCE_DATA = {
               {
                 "group": "hien-trang-bo-sung",
                 "files": [
-                  "assets/images/khong-ro-ngay_cong-rao-1074-3_01.jpg"
+                  "assets/images/khong-ro-ngay_cong-rao-1074-3_01.avif"
                 ]
               }
             ]

@@ -564,6 +564,16 @@
     }
     const lbVideo = document.getElementById('lightbox-video');
     let slides = [], slideIdx = 0;
+    const prefetched = new Set();
+    function prefetchImage(path) {
+      if (!path) return;
+      const url = encodeURI(path);
+      if (prefetched.has(url)) return;
+      prefetched.add(url);
+      const img = new Image();
+      img.decoding = 'async';
+      img.src = url;
+    }
     function setLightboxMode(isVideo) {
       lbImg.hidden = isVideo;
       document.getElementById('zoom-bar').hidden = isVideo;
@@ -582,6 +592,10 @@
         (slides.length > 1 ? `${slideIdx + 1}/${slides.length} — ` : '') + s.caption + (s.capture_date ? ` (Ngày chụp: ${s.capture_date})` : '');
       pointers.clear();
       setZoom(1);
+      if (slides.length > 1) {
+        prefetchImage(slides[(slideIdx + 1) % slides.length].file_path);
+        prefetchImage(slides[(slideIdx - 1 + slides.length) % slides.length].file_path);
+      }
     }
     function openSlides(list, start) {
       if (!list.length) return;
@@ -880,6 +894,17 @@
         });
       }
       renderImages();
+
+      // Prefetch nền toàn bộ ảnh AVIF (ưu tiên nhóm Hiện nay & Bản đồ trước)
+      const schedule = window.requestIdleCallback || (fn => setTimeout(fn, 600));
+      schedule(() => {
+        const items = data.related_images.items;
+        const priority = items.filter(i => i.group === 'hien-trang-bo-sung' || i.group === 'ban-do');
+        const rest = items.filter(i => i.group !== 'hien-trang-bo-sung' && i.group !== 'ban-do');
+        [...priority, ...rest].forEach((it, idx) => {
+          setTimeout(() => prefetchImage(it.file_path), idx * 60);
+        });
+      });
     }
 
     fetch('evidence_videos.json')
