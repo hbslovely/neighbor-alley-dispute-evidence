@@ -277,6 +277,86 @@
       white-space: nowrap;
     }
 
+    .page-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 24px 0 18px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .page-tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .page-tab-btn:hover { border-color: var(--primary); color: var(--primary); }
+    .page-tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .page-panel[hidden] { display: none; }
+
+    .viol-groups {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .viol-group {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      box-shadow: var(--shadow);
+    }
+    .viol-group-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .status-unresolved { background: var(--danger-soft); color: var(--danger); }
+    .status-resolved { background: var(--ok-soft); color: var(--ok); }
+    .status-pending { background: var(--warn-soft); color: var(--warn); }
+    .viol-item {
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #f8fafc;
+      margin-bottom: 10px;
+    }
+    .viol-item:last-child { margin-bottom: 0; }
+    .viol-item h4 { margin: 0 0 4px; font-size: 0.96rem; }
+    .viol-item p { margin: 0 0 8px; font-size: 0.88rem; color: #334155; }
+    .viol-refs { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.8rem; }
+    .ref-btn {
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: var(--primary);
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .ref-btn:hover { background: var(--primary-soft); border-color: var(--primary); }
+
     .video-media {
       background: #0b1120;
       display: flex;
@@ -363,6 +443,12 @@
       max-width: 760px;
     }
     .lightbox { overflow: hidden; }
+    .lightbox [hidden] { display: none !important; }
+    .lightbox video { max-width: 92vw; max-height: 78vh; border-radius: 8px; background: #000; }
+    .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 46px; height: 46px; border: 0; border-radius: 50%; background: rgba(15,23,42,0.75); color: #fff; font-size: 1.6rem; cursor: pointer; }
+    .lb-nav:hover { background: var(--primary); }
+    #lb-prev { left: 16px; }
+    #lb-next { right: 16px; }
     .lightbox img { touch-action: none; user-select: none; }
     .lightbox-caption, .zoom-bar, .lightbox-close { z-index: 1; }
     .lightbox-caption, .zoom-bar { position: relative; background: rgba(15,23,42,0.8); padding: 6px 12px; border-radius: 8px; }
@@ -398,26 +484,46 @@
 
     <section class="meta-grid" id="meta-grid"></section>
 
-    <div class="section-header">
-      <h2>1. Danh mục Video Chứng cứ (theo mốc thời gian)</h2>
-      <div class="filter-bar" id="filter-bar"></div>
+    <div class="page-tabs" id="page-tabs">
+      <button class="page-tab-btn active" data-page="videos" id="ptab-videos">1. Video chứng cứ</button>
+      <button class="page-tab-btn" data-page="images" id="ptab-images">2. Hình ảnh</button>
+      <button class="page-tab-btn" data-page="violations" id="ptab-violations">3. Tổng hợp vi phạm</button>
     </div>
 
-    <div class="disclaimer" id="disclaimer" style="margin-bottom:16px"></div>
-    <section class="video-list" id="video-list"></section>
-
-    <div class="section-header">
-      <h2>2. Hình ảnh</h2>
-      <div class="filter-bar" id="image-tabs"></div>
+    <div class="page-panel" id="panel-videos">
+      <div class="section-header" style="margin-top:8px">
+        <h2>1. Danh mục Video Chứng cứ (theo mốc thời gian)</h2>
+        <div class="filter-bar" id="filter-bar"></div>
+      </div>
+      <div class="disclaimer" id="disclaimer" style="margin-bottom:16px"></div>
+      <section class="video-list" id="video-list"></section>
     </div>
-    <div class="gallery-intro" id="gallery-intro"></div>
-    <section class="gallery-grid" id="gallery-grid"></section>
+
+    <div class="page-panel" id="panel-images" hidden>
+      <div class="section-header" style="margin-top:8px">
+        <h2>2. Hình ảnh</h2>
+        <div class="filter-bar" id="image-tabs"></div>
+      </div>
+      <div class="gallery-intro" id="gallery-intro"></div>
+      <section class="gallery-grid" id="gallery-grid"></section>
+    </div>
+
+    <div class="page-panel" id="panel-violations" hidden>
+      <div class="section-header" style="margin-top:8px">
+        <h2 id="violations-title">3. Tổng hợp các hành vi vi phạm</h2>
+      </div>
+      <div class="gallery-intro" id="violations-note"></div>
+      <section class="viol-groups" id="violations-groups"></section>
+    </div>
   </div>
 
   <div class="lightbox" id="lightbox" onclick="closeLightbox()">
     <button class="lightbox-close" aria-label="Đóng">&times;</button>
+    <button class="lb-nav" id="lb-prev" aria-label="Ảnh trước" onclick="event.stopPropagation(); showSlide(slideIdx - 1)">&#8249;</button>
+    <button class="lb-nav" id="lb-next" aria-label="Ảnh sau" onclick="event.stopPropagation(); showSlide(slideIdx + 1)">&#8250;</button>
     <img id="lightbox-img" src="" alt="" onclick="event.stopPropagation()" />
-    <div class="zoom-bar" onclick="event.stopPropagation()">
+    <video id="lightbox-video" controls playsinline hidden onclick="event.stopPropagation()"></video>
+    <div class="zoom-bar" id="zoom-bar" onclick="event.stopPropagation()">
       <button onclick="setZoom(zoom / 1.5)" aria-label="Thu nhỏ">&minus;</button>
       <span id="zoom-level">100%</span>
       <button onclick="setZoom(zoom * 1.5)" aria-label="Phóng to">+</button>
@@ -456,14 +562,48 @@
       if (zoom === 1) { panX = 0; panY = 0; }
       applyZoom();
     }
-    function openLightbox(src, caption) {
-      lbImg.src = src;
-      document.getElementById('lightbox-caption').textContent = caption;
+    const lbVideo = document.getElementById('lightbox-video');
+    let slides = [], slideIdx = 0;
+    function setLightboxMode(isVideo) {
+      lbImg.hidden = isVideo;
+      document.getElementById('zoom-bar').hidden = isVideo;
+      lbVideo.hidden = !isVideo;
+      const nav = !isVideo && slides.length > 1;
+      document.getElementById('lb-prev').hidden = !nav;
+      document.getElementById('lb-next').hidden = !nav;
       lb.classList.add('open');
+    }
+    function showSlide(i) {
+      slideIdx = (i + slides.length) % slides.length;
+      const s = slides[slideIdx];
+      lbImg.src = encodeURI(s.file_path);
+      lbImg.alt = s.caption;
+      document.getElementById('lightbox-caption').textContent =
+        (slides.length > 1 ? `${slideIdx + 1}/${slides.length} — ` : '') + s.caption + (s.capture_date ? ` (Ngày chụp: ${s.capture_date})` : '');
+      pointers.clear();
       setZoom(1);
     }
-    function closeLightbox() { lb.classList.remove('open'); pointers.clear(); }
+    function openSlides(list, start) {
+      if (!list.length) return;
+      slides = list;
+      showSlide(start || 0);
+      setLightboxMode(false);
+    }
+    function openVideoDialog(v) {
+      slides = [];
+      document.querySelectorAll('#video-list video, #video-list audio').forEach(m => m.pause());
+      lbVideo.src = encodeURI(v.file_path);
+      document.getElementById('lightbox-caption').textContent = `${v.id} — ${v.title} (${v.camera_timestamp_start})`;
+      setLightboxMode(true);
+      lbVideo.play().catch(() => {});
+    }
+    function closeLightbox() {
+      lb.classList.remove('open');
+      pointers.clear();
+      if (!lbVideo.hidden) { lbVideo.pause(); lbVideo.removeAttribute('src'); lbVideo.load(); }
+    }
     lb.addEventListener('wheel', (e) => {
+      if (lbImg.hidden) return;
       e.preventDefault();
       setZoom(zoom * Math.exp(-e.deltaY * 0.002), e.clientX, e.clientY);
     }, { passive: false });
@@ -489,6 +629,9 @@
     document.addEventListener('keydown', (e) => {
       if (!lb.classList.contains('open')) return;
       if (e.key === 'Escape') closeLightbox();
+      if (lbImg.hidden) return;
+      if (e.key === 'ArrowLeft' && slides.length > 1) { e.preventDefault(); showSlide(slideIdx - 1); }
+      if (e.key === 'ArrowRight' && slides.length > 1) { e.preventDefault(); showSlide(slideIdx + 1); }
       if (e.key === '+' || e.key === '=') setZoom(zoom * 1.5);
       if (e.key === '-') setZoom(zoom / 1.5);
     });
@@ -654,6 +797,62 @@
       renderFilters();
       renderVideos();
 
+      // Page-level tabs: Video / Hình ảnh / Tổng hợp vi phạm
+      const pageTabBtns = document.querySelectorAll('.page-tab-btn');
+      const pagePanels = {
+        videos: document.getElementById('panel-videos'),
+        images: document.getElementById('panel-images'),
+        violations: document.getElementById('panel-violations'),
+      };
+      document.getElementById('ptab-videos').textContent = `1. Video chứng cứ (${data.videos.length})`;
+      document.getElementById('ptab-images').textContent = `2. Hình ảnh (${data.related_images.total_images})`;
+
+      function switchPageTab(tab) {
+        pageTabBtns.forEach(b => b.classList.toggle('active', b.dataset.page === tab));
+        Object.entries(pagePanels).forEach(([k, el]) => { el.hidden = k !== tab; });
+      }
+      pageTabBtns.forEach(btn => {
+        btn.onclick = () => switchPageTab(btn.dataset.page);
+      });
+
+      // Tab 3: Tổng hợp vi phạm
+      const vs = data.violations_summary;
+      if (vs) {
+        const totalViol = vs.groups.reduce((s, g) => s + g.items.length, 0);
+        document.getElementById('ptab-violations').textContent = `3. Tổng hợp vi phạm (${totalViol})`;
+        document.getElementById('violations-title').textContent = `3. ${vs.title}`;
+        document.getElementById('violations-note').textContent = vs.note;
+        const container = document.getElementById('violations-groups');
+        container.innerHTML = vs.groups.map(g => `
+          <div class="viol-group">
+            <h3 class="viol-group-title">
+              <span class="status-pill status-${g.status}">${g.label}</span>
+              <span style="color:var(--muted);font-size:0.86rem;font-weight:500">(${g.items.length} mục)</span>
+            </h3>
+            ${g.items.map(it => `
+              <div class="viol-item">
+                <h4>${it.title}</h4>
+                <p>${it.detail}</p>
+                <div class="viol-refs">
+                  <span style="color:var(--muted)">Chứng cứ:</span>
+                  ${(it.evidence_videos || []).map(vid => `<button class="ref-btn" data-vid="${vid}">${vid}</button>`).join('')}
+                  ${(it.evidence_images || []).map(ref => `<button class="ref-btn" data-img-group="${ref.group}" data-files="${(ref.files || []).join('|')}">Ảnh: ${data.related_images.groups.find(g => g.id === ref.group).label}</button>`).join('')}
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `).join('');
+        container.querySelectorAll('.ref-btn[data-vid]').forEach(btn => {
+          btn.onclick = () => openVideoDialog(data.videos.find(v => v.id === btn.dataset.vid));
+        });
+        container.querySelectorAll('.ref-btn[data-img-group]').forEach(btn => {
+          btn.onclick = () => {
+            const files = btn.dataset.files ? btn.dataset.files.split('|') : null;
+            openSlides(data.related_images.items.filter(i => i.group === btn.dataset.imgGroup && (!files || files.includes(i.file_path))), 0);
+          };
+        });
+      }
+
       // Hình ảnh: mỗi nhóm trong related_images.groups là một tab
       const groups = data.related_images.groups;
       let activeGroup = groups[0].id;
@@ -677,7 +876,7 @@
           </div>
         `).join('');
         grid.querySelectorAll('.photo-card').forEach((card, i) => {
-          card.onclick = () => openLightbox(encodeURI(shown[i].file_path), shown[i].caption);
+          card.onclick = () => openSlides(shown, i);
         });
       }
       renderImages();

@@ -38,7 +38,7 @@
   "related_images": {
     "title": "Hình ảnh",
     "folder": "assets/images",
-    "total_images": 32,
+    "total_images": 38,
     "summary": "Hàng xóm dựng mái bạt xám, đậu xe ô tô màu vàng (Honda Brio), đặt dày đặc chậu cây/hoa và xe máy ngay trên lối đi chung đối diện cổng sắt đen của Gia đình chủ nhà, gây thu hẹp và cản trở lưu thông.",
     "items": [
       {
@@ -232,6 +232,42 @@
         "capture_date": "04/04/2026",
         "caption": "Ảnh chụp màn hình camera: hai người đi xe máy dừng trước cổng (đồng hồ camera 09:20:25). Xem video VID-24.",
         "group": "anh-04-04-2026"
+      },
+      {
+        "file_path": "assets/images/khong-ro-ngay_cong-rao-1074-3_01.jpg",
+        "capture_date": null,
+        "caption": "Cổng rào tự phát ở hẻm 1074/3: khung sắt lưới B40 dựng chắn ngang hẻm, chậu cây và vật dụng đặt sát chân rào. Theo Gia đình chủ nhà: cổng rào có chiều cao giới hạn, gây mất an toàn thoát nạn/PCCC.",
+        "group": "hien-trang-bo-sung"
+      },
+      {
+        "file_path": "assets/images/khong-ro-ngay_mai-hien-hem-cong_02.jpg",
+        "capture_date": null,
+        "caption": "Mái hiên/mái bạt tự gắn trên phần đất hẻm công cộng, phía dưới đặt xe máy, xe đạp và phơi quần áo. Theo Gia đình chủ nhà: đã có yêu cầu tháo gỡ nhưng chưa được tháo gỡ.",
+        "group": "hien-trang-bo-sung"
+      },
+      {
+        "file_path": "assets/images/22-12-2026_xe-may-ban-dem_01.jpg",
+        "capture_date": "22/12/2026",
+        "caption": "Ảnh từ camera lúc 00:05:21 ngày 22/12/2026: xe máy và xe đạp đậu ngoài hẻm vào ban đêm, không có người trông coi. Theo Gia đình chủ nhà: tiềm ẩn nguy cơ mất an ninh trật tự (trộm cắp); kiến nghị chủ nhà trọ sắp xếp xe cộ bảo đảm an ninh.",
+        "group": "hien-trang-bo-sung"
+      },
+      {
+        "file_path": "assets/images/23-12-2026_coi-noi-mai-che-khung-sat_01.jpg",
+        "capture_date": "23/12/2026",
+        "caption": "Ảnh từ camera lúc 13:20:07 ngày 23/12/2026: hiện trạng nhà 1074/7/6 cơi nới phần mái che và bắt khung sắt ra phía hẻm. Theo Gia đình chủ nhà: ảnh hưởng đến công tác PCCC.",
+        "group": "hien-trang-bo-sung"
+      },
+      {
+        "file_path": "assets/images/23-12-2026_xe-may-ban-dem_01.jpg",
+        "capture_date": "23/12/2026",
+        "caption": "Ảnh từ camera cổng lúc 02:00:19 ngày 23/12/2026 (góc nhìn khác vào ban đêm): nhiều xe máy, xe đạp đậu dọc tường ngoài hẻm, không có người trông coi.",
+        "group": "hien-trang-bo-sung"
+      },
+      {
+        "file_path": "assets/images/23-12-2026_xe-may-ban-ngay_01.jpg",
+        "capture_date": "23/12/2026",
+        "caption": "Ảnh từ camera cổng lúc 13:00:25 ngày 23/12/2026 (ban ngày, cùng góc nhìn): xe máy, xe đạp đậu dọc tường cùng nhiều đồ đạc để bừa bãi ngoài hẻm (tấm chắn, chậu cây, dây, đồ phơi) — theo Gia đình chủ nhà, việc để đồ đạc bừa bãi ảnh hưởng mỹ quan khu vực.",
+        "group": "hien-trang-bo-sung"
       }
     ],
     "capture_date": "22/02/2026",
@@ -245,12 +281,12 @@
       {
         "id": "hien-trang-22-02-2026",
         "label": "Hiện trạng 22/02/2026",
-        "intro": "Hàng xóm dựng mái bạt xám, đậu xe ô tô màu vàng (Honda Brio), đặt dày đặc chậu cây/hoa và xe máy ngay trên lối đi chung đối diện cổng sắt đen của Gia đình chủ nhà, gây thu hẹp và cản trở lưu thông. Các ảnh chụp ô tô & hiện trạng lấn chiếm lối đi chung được chụp ngày 22/02/2026 (theo xác nhận của Gia đình chủ nhà)."
+        "intro": "Hàng xóm dựng mái bạt xám, đậu xe ô tô màu vàng (Honda Brio), đặt dày đặc chậu cây/hoa và xe máy ngay trên lối đi chung đối diện cổng sắt đen của Gia đình chủ nhà, gây thu hẹp và cản trở lưu thông. Các ảnh chụp ô tô & hiện trạng lấn chiếm lối đi chung được chụp ngày 22/02/2026 (theo xác nhận của Gia đình chủ nhà). Ghi nhận vào ban đêm có ô tô, xe máy đậu ngoài lối đi chung không có người trông coi — có dấu hiệu lấn chiếm lối đi chung, cản trở lưu thông và lối thoát nạn/PCCC."
       },
       {
         "id": "anh-14-03-2026",
         "label": "Khu vực hẻm 14/03/2026",
-        "intro": "Ảnh chụp bằng điện thoại tối 14/03/2026, từ 21:20 đến 21:25 (theo thông tin gốc của ảnh)."
+        "intro": "Ảnh chụp bằng điện thoại tối 14/03/2026, từ 21:20 đến 21:25 (theo thông tin gốc của ảnh). Ghi nhận nhiều xe máy (có xe phủ bạt), xe đạp đậu ngoài hẻm vào ban đêm không có người trông coi (ảnh 02, 06–13, 15) — có dấu hiệu lấn chiếm lối đi chung, cản trở lưu thông và lối thoát nạn/PCCC."
       },
       {
         "id": "anh-01-04-2026",
@@ -261,6 +297,11 @@
         "id": "anh-04-04-2026",
         "label": "Ngày 04/04/2026",
         "intro": "Ảnh chụp màn hình camera sáng 04/04/2026."
+      },
+      {
+        "id": "hien-trang-bo-sung",
+        "label": "Hiện nay",
+        "intro": "Hiện trạng hiện nay do Gia đình chủ nhà cung cấp: cổng rào tự phát ở hẻm 1074/3, mái hiên tự gắn trên đất hẻm công cộng, xe cộ đậu ngoài hẻm vào ban đêm không có người trông coi, để đồ đạc bừa bãi ảnh hưởng mỹ quan, và nhà 1074/7/6 cơi nới mái che, bắt khung sắt."
       }
     ]
   },
@@ -801,5 +842,148 @@
       ],
       "people_source": "Nhân thân giọng nói do Gia đình chủ nhà xác nhận."
     }
-  ]
+  ],
+  "violations_summary": {
+    "title": "Tổng hợp các hành vi vi phạm",
+    "note": "Phân loại theo tình trạng xử lý (theo xác nhận của Gia đình chủ nhà). Nhấn vào từng chứng cứ để xem video hoặc hình ảnh.",
+    "groups": [
+      {
+        "status": "unresolved",
+        "label": "Chưa được xử lý",
+        "items": [
+          {
+            "title": "Tự ý dựng rào chắn ngang hẻm công cộng 1074/7, ngăn người khác đi qua lại",
+            "detail": "Hẻm 1074/7 là hẻm công cộng nhưng bị người dân tự ý dựng rào và ngăn không cho người khác đi qua lại — cụ thể là Gia đình chủ nhà (1074/3/9).",
+            "evidence_videos": [
+              "VID-06"
+            ],
+            "evidence_images": [
+              {
+                "group": "anh-01-04-2026",
+                "files": [
+                  "assets/images/01-04-2026_khu-vuc-hem-ban-dem_01.jpg",
+                  "assets/images/01-04-2026_khu-vuc-hem-ban-dem_02.jpg",
+                  "assets/images/01-04-2026_khu-vuc-hem-ban-dem_03.jpg"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Hát karaoke âm lượng to gây tiếng ồn trong khu dân cư",
+            "detail": "Hát karaoke vào buổi tối (20:52) và mang loa kéo ra đặt ở ghế đá trước nhà để hát karaoke.",
+            "evidence_videos": [
+              "VID-03",
+              "VID-07"
+            ],
+            "evidence_images": []
+          },
+          {
+            "title": "Đậu xe máy qua đêm ngoài hẻm không có người trông coi",
+            "detail": "Xe máy, xe đạp đậu ngoài hẻm vào ban đêm không có người trông coi, ảnh hưởng an ninh trật tự (trộm cắp). Kiến nghị chủ nhà trọ sắp xếp xe cộ bảo đảm an ninh.",
+            "evidence_videos": [],
+            "evidence_images": [
+              {
+                "group": "hien-trang-bo-sung",
+                "files": [
+                  "assets/images/22-12-2026_xe-may-ban-dem_01.jpg",
+                  "assets/images/23-12-2026_xe-may-ban-dem_01.jpg"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Tự ý gắn mái hiên/mái bạt trên phần đất hẻm công cộng",
+            "detail": "Mái hiên/mái bạt sọc tự gắn trên phần đất hẻm công cộng (phía dưới đặt xe máy, xe đạp, phơi đồ), đã có yêu cầu tháo gỡ nhưng chưa tháo. Đề nghị xử lý, tháo gỡ mái hiên.",
+            "evidence_videos": [],
+            "evidence_images": [
+              {
+                "group": "hien-trang-bo-sung",
+                "files": [
+                  "assets/images/khong-ro-ngay_mai-hien-hem-cong_02.jpg"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Tự ý dựng cổng rào khung sắt lưới B40 chắn ngang hẻm 1074/3",
+            "detail": "Cổng rào tự phát dựng chắn ngang hẻm 1074/3, có chiều cao giới hạn gây mất an toàn thoát nạn/PCCC. Đề nghị tháo gỡ cổng rào.",
+            "evidence_videos": [],
+            "evidence_images": [
+              {
+                "group": "hien-trang-bo-sung",
+                "files": [
+                  "assets/images/khong-ro-ngay_cong-rao-1074-3_01.jpg"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "status": "resolved",
+        "label": "Đã được xử lý",
+        "items": [
+          {
+            "title": "Đậu xe ô tô chiếm dụng lối đi chung trước cổng",
+            "detail": "Hàng xóm đậu ô tô màu vàng (Honda Brio) dưới mái bạt ngay trên lối đi chung đối diện cổng Gia đình chủ nhà.",
+            "evidence_videos": [
+              "VID-01",
+              "VID-02",
+              "VID-06"
+            ],
+            "evidence_images": [
+              {
+                "group": "hien-trang-22-02-2026"
+              }
+            ]
+          },
+          {
+            "title": "Đặt vật dụng chiếm lối đi chung",
+            "detail": "Đặt chậu cây/hoa, bàn ghế và các vật dụng ngay trên lối đi chung trước cổng.",
+            "evidence_videos": [
+              "VID-01"
+            ],
+            "evidence_images": [
+              {
+                "group": "hien-trang-22-02-2026"
+              },
+              {
+                "group": "anh-14-03-2026"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "status": "pending",
+        "label": "Chứng cứ minh họa việc hay gây hấn (không yêu cầu xử lý riêng)",
+        "items": [
+          {
+            "title": "Chửi bới, xúc phạm liên quan đến việc lắp camera an ninh",
+            "detail": "Lớn tiếng chửi bới, xúc phạm Gia đình chủ nhà buổi sáng 02/04/2026. Đoạn này chỉ mang tính thông báo/ghi nhận sự việc; sau đó phía Hàng xóm tự gắn bảng che camera (theo Gia đình chủ nhà).",
+            "evidence_videos": [
+              "VID-04"
+            ],
+            "evidence_images": []
+          },
+          {
+            "title": "Xô xát, đánh nhau tập thể trước cổng nhà",
+            "detail": "Vụ xô xát, đánh nhau với nhiều người tham gia ngay trên lối đi chung chiều 19/04/2026.",
+            "evidence_videos": [
+              "VID-05"
+            ],
+            "evidence_images": []
+          },
+          {
+            "title": "Chửi nhau, gây mất trật tự vào giờ nghỉ trưa",
+            "detail": "Chửi bới, to tiếng giữa hai bên lúc 12:54 ngày 17/12/2026.",
+            "evidence_videos": [
+              "VID-08"
+            ],
+            "evidence_images": []
+          }
+        ]
+      }
+    ]
+  }
 }
