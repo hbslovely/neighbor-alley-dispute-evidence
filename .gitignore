@@ -1,0 +1,4 @@
+.venv-stt/
+.tmp_analysis/
+.DS_Store
+*.zip
