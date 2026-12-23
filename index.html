@@ -208,16 +208,73 @@
       font-weight: 600;
       color: var(--primary);
     }
-    .transcript-seg {
-      margin-top: 8px;
-      padding-top: 8px;
-      border-top: 1px dashed var(--border);
+    .card-tabs {
+      display: flex;
+      gap: 6px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      margin-top: 2px;
+    }
+    .card-tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .card-tab-btn:hover { border-color: var(--primary); color: var(--primary); }
+    .card-tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .card-tab-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card-tab-panel[hidden] { display: none; }
+    .transcript-note {
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .transcript-item {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-size: 0.88rem;
+    }
+    .transcript-item:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .transcript-item.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .transcript-item .play-hint {
+      margin-left: auto;
+      font-size: 0.76rem;
+      color: var(--primary);
+      font-weight: 600;
+      white-space: nowrap;
     }
     .seg-time {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 0.78rem;
-      color: var(--muted);
-      margin-right: 6px;
+      color: var(--primary);
+      font-weight: 600;
+      white-space: nowrap;
     }
 
     .video-media {
@@ -469,6 +526,21 @@
       let activeCat = 'Tất cả';
       const filterBar = document.getElementById('filter-bar');
 
+      function seekCardVideo(card, startSec) {
+        const videoEl = card.querySelector('video');
+        if (!videoEl) return;
+        const seekAndPlay = () => {
+          videoEl.currentTime = startSec;
+          videoEl.play().catch(() => {});
+        };
+        if (videoEl.readyState >= 1) {
+          seekAndPlay();
+        } else {
+          videoEl.addEventListener('loadedmetadata', seekAndPlay, { once: true });
+          videoEl.load();
+        }
+      }
+
       function renderFilters() {
         filterBar.innerHTML = categories.map(cat => `
           <button class="filter-btn ${cat === activeCat ? 'active' : ''}" data-cat="${cat}">${cat}</button>
@@ -490,21 +562,50 @@
 
         list.innerHTML = filtered.map(v => {
           const segs = v.speech_transcript?.segments || [];
-          const transcriptHtml = segs.length > 0
-            ? `<details class="transcript-box">
-                <summary>Xem lời nói trích xuất thô (${segs.length} đoạn — cần đối chiếu bản gốc)</summary>
-                <div style="margin-top:6px;color:#64748b;font-size:0.82rem;">${v.speech_transcript.note}</div>
-                ${segs.map(s => `
-                  <div class="transcript-seg">
-                    <span class="seg-time">[${fmtSec(s.start_sec)} - ${fmtSec(s.end_sec)}]</span>
-                    <span>"${s.text_confirmed || s.text_asr_raw}"${s.text_confirmed ? ' <strong style="color:var(--ok)">(chủ nhà đã xác nhận)</strong>' : ''}</span>
-                  </div>
-                `).join('')}
-              </details>`
-            : '';
+          const hasTranscript = segs.length > 0;
+
+          const detailsHtml = `
+            <p class="short-summary">${v.short_summary}</p>
+
+            ${v.people ? `<div class="sub-block">
+              <h4>Người trong video</h4>
+              <ul>${v.people.map(p => `<li><strong>${p.name}:</strong> ${p.appearance}</li>`).join('')}</ul>
+              <div style="color:#64748b;font-size:0.82rem;">${v.people_source}</div>
+            </div>` : ''}
+
+            <div class="sub-block">
+              <h4>Diễn biến quan sát được</h4>
+              <ul>${v.visual_observations.map(o => `<li>${o}</li>`).join('')}</ul>
+            </div>
+
+            ${v.potential_violations.length ? `<div class="sub-block">
+              <h4>Hành vi có dấu hiệu vi phạm</h4>
+              <ul>${v.potential_violations.map(p => `<li>${p}</li>`).join('')}</ul>
+            </div>` : ''}
+          `;
+
+          const bodyHtml = hasTranscript ? `
+            <div class="card-tabs">
+              <button class="card-tab-btn active" data-panel="info">Thông tin</button>
+              <button class="card-tab-btn" data-panel="transcript">Transcript (${segs.length} đoạn)</button>
+            </div>
+            <div class="card-tab-panel" data-panel="info">
+              ${detailsHtml}
+            </div>
+            <div class="card-tab-panel" data-panel="transcript" hidden>
+              <div class="transcript-note">${v.speech_transcript.note}</div>
+              ${segs.map(s => `
+                <div class="transcript-item" data-sec="${s.start_sec}" title="Nhấn để tua video đến mốc này">
+                  <span class="seg-time">[${fmtSec(s.start_sec)} - ${fmtSec(s.end_sec)}]</span>
+                  <span>"${s.text_confirmed || s.text_asr_raw}"${s.text_confirmed ? ' <strong style="color:var(--ok)">(chủ nhà đã xác nhận)</strong>' : ''}</span>
+                  <span class="play-hint">Phát &#9654;</span>
+                </div>
+              `).join('')}
+            </div>
+          ` : detailsHtml;
 
           return `
-            <article class="video-card">
+            <article class="video-card" id="video-${v.id}">
               <div class="video-info">
                 <div class="video-top">
                   <span class="badge badge-id">${v.id}</span>
@@ -512,25 +613,7 @@
                   <span class="badge badge-cat">${v.violation_category}</span>
                 </div>
                 <h3>${v.title}</h3>
-                <p class="short-summary">${v.short_summary}</p>
-
-                ${v.people ? `<div class="sub-block">
-                  <h4>Người trong video</h4>
-                  <ul>${v.people.map(p => `<li><strong>${p.name}:</strong> ${p.appearance}</li>`).join('')}</ul>
-                  <div style="color:#64748b;font-size:0.82rem;">${v.people_source}</div>
-                </div>` : ''}
-
-                <div class="sub-block">
-                  <h4>Diễn biến quan sát được</h4>
-                  <ul>${v.visual_observations.map(o => `<li>${o}</li>`).join('')}</ul>
-                </div>
-
-                <div class="sub-block">
-                  <h4>Hành vi có dấu hiệu vi phạm</h4>
-                  <ul>${v.potential_violations.map(p => `<li>${p}</li>`).join('')}</ul>
-                </div>
-
-                ${transcriptHtml}
+                ${bodyHtml}
               </div>
 
               <div class="video-media">
@@ -547,6 +630,25 @@
             </article>
           `;
         }).join('');
+
+        list.querySelectorAll('.video-card').forEach(card => {
+          const tabBtns = card.querySelectorAll('.card-tab-btn');
+          const panels = card.querySelectorAll('.card-tab-panel');
+          tabBtns.forEach(btn => {
+            btn.onclick = () => {
+              const target = btn.dataset.panel;
+              tabBtns.forEach(b => b.classList.toggle('active', b === btn));
+              panels.forEach(p => { p.hidden = p.dataset.panel !== target; });
+            };
+          });
+          card.querySelectorAll('.transcript-item').forEach(item => {
+            item.onclick = () => {
+              card.querySelectorAll('.transcript-item').forEach(i => i.classList.remove('active'));
+              item.classList.add('active');
+              seekCardVideo(card, Number(item.dataset.sec));
+            };
+          });
+        });
       }
 
       renderFilters();

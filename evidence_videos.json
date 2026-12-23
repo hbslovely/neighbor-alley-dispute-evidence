@@ -29,7 +29,7 @@
       "title": "Lưu ý trước khi xem",
       "points": [
         "Các video và hình ảnh trong hồ sơ là ghi nhận thực tế do Gia đình chủ nhà cung cấp. Gia đình chúng tôi khẳng định không chỉnh sửa nội dung và sẵn sàng hỗ trợ cơ quan chức năng xác minh.",
-        "VID-04 gồm hai đoạn ghi hình nối tiếp: đồng hồ camera chuyển từ 07:42:31 sang 07:44:16. Bảy video còn lại có đồng hồ camera khớp với thời lượng video.",
+        "VID-04 gồm hai đoạn ghi hình nối tiếp: đồng hồ camera chuyển từ 07:42:31 sang 07:44:16. Các video camera còn lại có đồng hồ khớp với thời lượng video (chênh lệch không quá 2 giây). VID-09 quay bằng điện thoại, ngày giờ lấy từ thông tin gốc của tệp.",
         "Một số video chỉ có tiếng, không thấy mặt người nói. Nếu có ý kiến cho rằng giọng nói không đúng người, chúng tôi đề nghị ghi âm mẫu giọng nói để gửi đi giám định, đối chiếu.",
         "Gia đình chúng tôi lo ngại cho sự an toàn của mình. Nếu sau này có sự việc xảy ra, hồ sơ này là căn cứ để chúng tôi gửi đến cơ quan có thẩm quyền đề nghị bảo vệ."
       ]
@@ -38,7 +38,7 @@
   "related_images": {
     "title": "Hình ảnh",
     "folder": "assets/images",
-    "total_images": 11,
+    "total_images": 32,
     "summary": "Hàng xóm dựng mái bạt xám, đậu xe ô tô màu vàng (Honda Brio), đặt dày đặc chậu cây/hoa và xe máy ngay trên lối đi chung đối diện cổng sắt đen của Gia đình chủ nhà, gây thu hẹp và cản trở lưu thông.",
     "items": [
       {
@@ -106,6 +106,132 @@
         "caption": "Cận cảnh các chậu cây cảnh đặt sát đầu xe ô tô vàng trên lối đi chung.",
         "capture_date": "22/02/2026",
         "group": "hien-trang-22-02-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_01.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Mái bạt sọc xanh trắng, ghế và cây cảnh trong hẻm (21:20:30).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_02.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Xe đạp và chậu cây cạnh bức tường có vết nứt (21:20:41).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_03.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Bàn, ghế và chậu cây đặt trong hẻm (21:21:21).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_04.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Mái bạt sọc xanh trắng, ghế và cây cảnh trong hẻm (21:21:27).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_05.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Khu vực cổng song sắt có treo đồ, phía trước có nón lá và vật dụng (21:22:14).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_06.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Xe máy phủ bạt, bàn ghế và chậu cây trong hẻm; trên tường có các tờ thông báo màu cam (21:22:56).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_07.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Xe máy phủ bạt và các tờ thông báo màu cam trên tường (21:23:00).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_08.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Xe máy, xe đạp và chậu cây trong hẻm (21:23:17).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_09.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Các xe máy và xe đạp đậu cạnh tường (21:23:32).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_10.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Xe đạp và chậu cây, chụp gần (21:23:42).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_11.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Toàn cảnh: xe máy phủ bạt, bàn ghế, chậu cây và mái bạt sọc (21:24:15).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_12.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Toàn cảnh: xe máy phủ bạt, bàn ghế, chậu cây và mái bạt sọc (21:24:20).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_13.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Cột điện cạnh cổng; xe máy phủ bạt phía trong hẻm (21:24:58).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_14.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Cột điện, lan can và giỏ hoa treo, chụp gần (21:25:14).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/14-03-2026_khu-vuc-hem-ban-dem_15.jpg",
+        "capture_date": "14/03/2026",
+        "caption": "Cột điện, lan can và xe máy phủ bạt (21:25:19).",
+        "group": "anh-14-03-2026"
+      },
+      {
+        "file_path": "assets/images/01-04-2026_anh-man-hinh-camera_01.png",
+        "capture_date": "01/04/2026",
+        "caption": "Ảnh chụp màn hình camera góc cao: có người ngồi ở bàn dưới mái che (đồng hồ camera 15:39:34).",
+        "group": "anh-01-04-2026"
+      },
+      {
+        "file_path": "assets/images/01-04-2026_anh-man-hinh-camera_02.png",
+        "capture_date": "01/04/2026",
+        "caption": "Ảnh chụp màn hình camera, phóng to: người ngồi ở bàn, trên bàn có bìa hồ sơ màu xanh (ảnh chụp lúc 15:41:42).",
+        "group": "anh-01-04-2026"
+      },
+      {
+        "file_path": "assets/images/01-04-2026_khu-vuc-hem-ban-dem_01.jpg",
+        "capture_date": "01/04/2026",
+        "caption": "Hẻm vào ban đêm, cuối hẻm có cổng song sắt; chậu cây đặt dọc lối đi (21:52:56).",
+        "group": "anh-01-04-2026"
+      },
+      {
+        "file_path": "assets/images/01-04-2026_khu-vuc-hem-ban-dem_02.jpg",
+        "capture_date": "01/04/2026",
+        "caption": "Hẻm vào ban đêm, cuối hẻm có cổng song sắt; chậu cây đặt dọc lối đi (21:53:07).",
+        "group": "anh-01-04-2026"
+      },
+      {
+        "file_path": "assets/images/01-04-2026_khu-vuc-hem-ban-dem_03.jpg",
+        "capture_date": "01/04/2026",
+        "caption": "Hẻm vào ban đêm, cuối hẻm có cổng song sắt; chậu cây đặt dọc lối đi (21:53:10).",
+        "group": "anh-01-04-2026"
+      },
+      {
+        "file_path": "assets/images/04-04-2026_anh-man-hinh-camera_01.png",
+        "capture_date": "04/04/2026",
+        "caption": "Ảnh chụp màn hình camera: hai người đi xe máy dừng trước cổng (đồng hồ camera 09:20:25). Xem video VID-24.",
+        "group": "anh-04-04-2026"
       }
     ],
     "capture_date": "22/02/2026",
@@ -120,6 +246,21 @@
         "id": "hien-trang-22-02-2026",
         "label": "Hiện trạng 22/02/2026",
         "intro": "Hàng xóm dựng mái bạt xám, đậu xe ô tô màu vàng (Honda Brio), đặt dày đặc chậu cây/hoa và xe máy ngay trên lối đi chung đối diện cổng sắt đen của Gia đình chủ nhà, gây thu hẹp và cản trở lưu thông. Các ảnh chụp ô tô & hiện trạng lấn chiếm lối đi chung được chụp ngày 22/02/2026 (theo xác nhận của Gia đình chủ nhà)."
+      },
+      {
+        "id": "anh-14-03-2026",
+        "label": "Khu vực hẻm 14/03/2026",
+        "intro": "Ảnh chụp bằng điện thoại tối 14/03/2026, từ 21:20 đến 21:25 (theo thông tin gốc của ảnh)."
+      },
+      {
+        "id": "anh-01-04-2026",
+        "label": "Ngày 01/04/2026",
+        "intro": "Hai ảnh chụp màn hình camera buổi chiều và ba ảnh chụp hẻm bằng điện thoại lúc 21:52–21:53 ngày 01/04/2026."
+      },
+      {
+        "id": "anh-04-04-2026",
+        "label": "Ngày 04/04/2026",
+        "intro": "Ảnh chụp màn hình camera sáng 04/04/2026."
       }
     ]
   },
@@ -200,6 +341,85 @@
       "people_source": "Nhân thân do Gia đình chủ nhà xác nhận."
     },
     {
+      "id": "VID-09",
+      "title": "Quay khu vực hẻm vào ban đêm",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/14-03-2026_21-25-57_quay-khu-vuc-hem-ban-dem.mp4",
+      "camera_timestamp_start": "14/03/2026, 21:25:57",
+      "duration_seconds": 11.0,
+      "resolution": "1080x1920",
+      "has_audio": true,
+      "short_summary": "Tối 14/03/2026, video quay bằng điện thoại ghi lại khu vực hẻm: cây cảnh, xe máy và mặt tiền nhà.",
+      "visual_observations": [
+        "21:25:57: Video quét ngang khu vực hẻm, thấy cây cảnh và xe máy để trong hẻm.",
+        "Ngày giờ lấy từ thông tin gốc của tệp quay bằng điện thoại. Bản trên trang đã chuyển định dạng để xem được trên trình duyệt; tệp gốc được giữ nguyên."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-10",
+      "title": "Người qua lại trong hẻm, xe máy đậu trong hẻm",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/15-03-2026_09-32-26_nguoi-qua-lai-trong-hem.mp4",
+      "camera_timestamp_start": "15/03/2026, 09:32:26",
+      "duration_seconds": 83.9,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Sáng 15/03/2026, camera góc cao ghi lại cảnh người đi trong hẻm về phía mái che; nhiều xe máy đậu trong hẻm.",
+      "visual_observations": [
+        "09:32–09:33: Có người đi bộ trong hẻm về phía mái che và giàn cây.",
+        "Nhiều xe máy đậu trong hẻm trong suốt video."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-11",
+      "title": "Người qua lại trong hẻm, xe máy đỏ rời đi",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/15-03-2026_09-38-06_nguoi-qua-lai-xe-may-roi-di.mp4",
+      "camera_timestamp_start": "15/03/2026, 09:38:06",
+      "duration_seconds": 181.5,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Sáng 15/03/2026, camera góc cao ghi lại cảnh nhiều người qua lại trong hẻm và xe máy đỏ đậu cạnh cổng rời đi.",
+      "visual_observations": [
+        "09:38–09:41: Nhiều người qua lại trong hẻm.",
+        "Xe máy màu đỏ đậu cạnh cổng được đưa đi."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-12",
+      "title": "Xe máy đậu dọc tường, người qua lại trước cổng",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/16-03-2026_17-14-45_xe-may-dau-doc-tuong.mp4",
+      "camera_timestamp_start": "16/03/2026, 17:14:45",
+      "duration_seconds": 181.9,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 16/03/2026, camera nhìn ra cổng ghi lại xe máy đậu dọc tường và người qua lại trước cổng.",
+      "visual_observations": [
+        "17:14–17:17: Xe máy đậu dọc bức tường đối diện cổng; một số người đi qua."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-13",
+      "title": "Người ngồi ở bàn dưới mái che, xe máy đậu trong hẻm",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/16-03-2026_17-29-47_nguoi-ngoi-duoi-mai-che.mp4",
+      "camera_timestamp_start": "16/03/2026, 17:29:47",
+      "duration_seconds": 83.4,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 16/03/2026, camera góc cao ghi lại một người ngồi ở bàn dưới mái che và xe máy đậu trong hẻm.",
+      "visual_observations": [
+        "17:29–17:31: Một người ngồi ở bàn dưới mái che, cạnh giàn cây.",
+        "Xe máy đậu dọc tường và cạnh cổng."
+      ],
+      "potential_violations": []
+    },
+    {
       "id": "VID-03",
       "title": "Hát karaoke âm lượng to vào buổi tối",
       "violation_category": "Gây tiếng ồn trong khu dân cư",
@@ -215,6 +435,161 @@
       "potential_violations": [
         "Hát karaoke âm lượng to, gây tiếng ồn trong khu dân cư vào buổi tối."
       ]
+    },
+    {
+      "id": "VID-14",
+      "title": "Người nam đưa tấm màu xanh vào sát lan can, ngay cạnh camera",
+      "violation_category": "Tấm màu xanh đặt sát lan can cạnh camera",
+      "file_path": "assets/videos/28-03-2026_16-03-00_dat-tam-xanh-sat-lan-can.mp4",
+      "camera_timestamp_start": "28/03/2026, 16:03:00",
+      "duration_seconds": 182.6,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 28/03/2026, một người nam mặc áo sơ mi kẻ caro xanh đứng ngoài lan can, đưa một tấm màu xanh vào sát lan can ngay cạnh camera.",
+      "visual_observations": [
+        "16:04:24–16:04:39: Người nam áo kẻ caro xanh ở ngay ngoài lan can, sát camera.",
+        "16:04:54–16:05:09: Người này cầm tấm màu xanh, đưa vào sát lan can.",
+        "16:05:24–16:05:39: Tấm màu xanh nằm sát mặt ngoài lan can.",
+        "Góc quay của camera thay đổi nhiều lần trong video."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-15",
+      "title": "Nhiều người dưới mái che trong hẻm",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/28-03-2026_16-05-51_nguoi-duoi-mai-che.mp4",
+      "camera_timestamp_start": "28/03/2026, 16:05:51",
+      "duration_seconds": 67.9,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 28/03/2026, camera góc cao ghi lại nhiều người ở khu vực mái che; xe máy và đồ chơi để trong hẻm.",
+      "visual_observations": [
+        "16:05–16:06: Có người ở dưới mái che, trong đó một người mặc áo vàng.",
+        "Xe máy và đồ chơi để trong hẻm."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-16",
+      "title": "Camera quay về phía tường và cổng Gia đình chủ nhà",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/28-03-2026_16-07-42_goc-quay-tuong-va-cong.mp4",
+      "camera_timestamp_start": "28/03/2026, 16:07:42",
+      "duration_seconds": 62.1,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 28/03/2026, camera cổng quay về phía tường và cổng nhà Gia đình chủ nhà.",
+      "visual_observations": [
+        "16:07–16:08: Góc quay hướng về phía tường xanh, cổng và đoạn hẻm bên ngoài."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-17",
+      "title": "Tấm màu xanh nằm sát lan can cạnh camera",
+      "violation_category": "Tấm màu xanh đặt sát lan can cạnh camera",
+      "file_path": "assets/videos/28-03-2026_16-10-37_tam-xanh-sat-lan-can.mp4",
+      "camera_timestamp_start": "28/03/2026, 16:10:37",
+      "duration_seconds": 65.9,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 28/03/2026, lúc 16:10, tấm màu xanh nằm sát mặt ngoài lan can, che phần bên trái khung hình.",
+      "visual_observations": [
+        "16:10–16:11: Tấm màu xanh ở phía ngoài lan can, chiếm phần bên trái khung hình."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-18",
+      "title": "Nhiều người ngồi ở bàn dưới mái che",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/28-03-2026_16-11-38_nguoi-ngoi-o-ban.mp4",
+      "camera_timestamp_start": "28/03/2026, 16:11:38",
+      "duration_seconds": 180.2,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 28/03/2026, camera góc cao ghi lại nhiều người ở bàn dưới mái che và người qua lại trong hẻm.",
+      "visual_observations": [
+        "16:11–16:14: Có người ngồi ở bàn, trong đó một người mặc áo vàng; một số người khác đi qua."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-19",
+      "title": "Người áo xanh đi lại dưới mái che và trong hẻm",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/28-03-2026_16-14-40_nguoi-ao-xanh-di-lai.mp4",
+      "camera_timestamp_start": "28/03/2026, 16:14:40",
+      "duration_seconds": 179.9,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 28/03/2026, camera góc cao ghi lại một người nam áo xanh đi lại ở khu vực mái che.",
+      "visual_observations": [
+        "16:14–16:17: Người nam áo xanh đi lại ở khu vực mái che.",
+        "Khoảng 16:16:55: Người này mang một vật dài, hình dạng giống chiếc thang."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-20",
+      "title": "Tấm màu xanh vẫn nằm sát lan can cạnh camera",
+      "violation_category": "Tấm màu xanh đặt sát lan can cạnh camera",
+      "file_path": "assets/videos/28-03-2026_16-16-53_tam-xanh-van-con-sat-lan-can.mp4",
+      "camera_timestamp_start": "28/03/2026, 16:16:53",
+      "duration_seconds": 121.9,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 28/03/2026, từ 16:16 đến 16:18, tấm màu xanh vẫn nằm sát mặt ngoài lan can.",
+      "visual_observations": [
+        "16:16–16:18: Tấm màu xanh ở phía ngoài lan can, chiếm phần bên trái khung hình."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-21",
+      "title": "Người áo xanh và người áo vàng ở bàn dưới mái che",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/28-03-2026_16-17-40_hai-nguoi-o-ban.mp4",
+      "camera_timestamp_start": "28/03/2026, 16:17:40",
+      "duration_seconds": 17.8,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 28/03/2026, camera góc cao ghi lại người nam áo xanh và người áo vàng ở bàn dưới mái che.",
+      "visual_observations": [
+        "16:17:40–16:17:58: Hai người ở cạnh bàn dưới mái che."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-22",
+      "title": "Người áo vàng rời đi, người áo xanh ngồi lại ở bàn",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/28-03-2026_16-17-58_nguoi-ao-vang-roi-di.mp4",
+      "camera_timestamp_start": "28/03/2026, 16:17:58",
+      "duration_seconds": 87.9,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 28/03/2026, người áo vàng rời khỏi bàn dưới mái che, người nam áo kẻ caro xanh ngồi lại.",
+      "visual_observations": [
+        "16:17–16:19: Người áo vàng rời đi; người nam áo kẻ caro xanh ngồi ở bàn."
+      ],
+      "potential_violations": []
+    },
+    {
+      "id": "VID-23",
+      "title": "Người áo xanh ngồi ở bàn rồi rời đi",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/28-03-2026_16-20-12_nguoi-ao-xanh-roi-ban.mp4",
+      "camera_timestamp_start": "28/03/2026, 16:20:12",
+      "duration_seconds": 179.9,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Chiều 28/03/2026, người nam áo kẻ caro xanh ngồi ở bàn dưới mái che, sau đó rời đi.",
+      "visual_observations": [
+        "16:20–16:23: Người nam áo kẻ caro xanh ngồi ở bàn rồi rời đi."
+      ],
+      "potential_violations": []
     },
     {
       "id": "VID-04",
@@ -276,6 +651,22 @@
         "Chửi bới, dùng lời lẽ xúc phạm liên quan đến việc lắp camera: \"Ngu bị gì đầu óc, không có đầu óc\" (00:52–00:54).",
         "Gây mất trật tự tại khu dân cư."
       ]
+    },
+    {
+      "id": "VID-24",
+      "title": "Hai người đi xe máy dừng trước cổng",
+      "violation_category": "Hiện trạng lối đi chung & người qua lại",
+      "file_path": "assets/videos/04-04-2026_09-20-04_hai-nguoi-dung-xe-truoc-cong.mp4",
+      "camera_timestamp_start": "04/04/2026, 09:20:04",
+      "duration_seconds": 182.0,
+      "resolution": "1920x1080",
+      "has_audio": true,
+      "short_summary": "Sáng 04/04/2026, hai người nam đi xe máy dừng trước cổng nhà Gia đình chủ nhà.",
+      "visual_observations": [
+        "Khoảng 09:20:25: Một người áo xanh dương đứng cạnh xe máy, một người áo xám ngồi trên xe.",
+        "09:21–09:22: Người áo xanh dương đi lại quanh xe và phía trước cổng; người áo xám vẫn ngồi trên xe."
+      ],
+      "potential_violations": []
     },
     {
       "id": "VID-05",
