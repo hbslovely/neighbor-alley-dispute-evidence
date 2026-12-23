@@ -306,17 +306,22 @@
 
     .guide-btn {
       margin-left: auto;
-      border: 1px solid var(--primary);
-      background: var(--primary-soft);
-      color: var(--primary);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.84rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      width: 34px;
+      height: 34px;
+      padding: 0;
+      border-radius: 50%;
+      font-size: 0.95rem;
       font-weight: 700;
       cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       transition: all 0.15s ease;
     }
-    .guide-btn:hover { background: var(--primary); color: #fff; }
+    .guide-btn:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
     .guide-modal {
       position: fixed;
       inset: 0;
@@ -547,7 +552,7 @@
       <button class="page-tab-btn active" data-page="violations" id="ptab-violations">1. Tổng hợp vi phạm</button>
       <button class="page-tab-btn" data-page="videos" id="ptab-videos">2. Video chứng cứ</button>
       <button class="page-tab-btn" data-page="images" id="ptab-images">3. Hình ảnh</button>
-      <button class="guide-btn" id="guide-btn" onclick="openGuide()">📋 Hướng dẫn trình bày</button>
+      <button class="guide-btn" id="guide-btn" onclick="openGuide()" title="Help" aria-label="Help">?</button>
     </div>
 
     <div class="page-panel" id="panel-videos" hidden>
@@ -580,7 +585,7 @@
   <div class="guide-modal" id="guide-modal" hidden onclick="if(event.target===this)closeGuide()">
     <div class="guide-panel" role="dialog" aria-modal="true" aria-label="Hướng dẫn trình bày">
       <div class="guide-head">
-        <strong>📋 Hướng dẫn trình bày với tổ dân phố</strong>
+        <strong>Help</strong>
         <button class="guide-close" onclick="closeGuide()" aria-label="Đóng">&times;</button>
       </div>
       <div class="guide-body" id="guide-body">Đang tải nội dung...</div>
@@ -603,6 +608,7 @@
   </div>
 
   <script src="evidence_data.js"></script>
+  <script src="huong_dan_data.js"></script>
   <script>
     function fmtSec(sec) {
       const m = Math.floor(sec / 60);
@@ -721,12 +727,16 @@
     }
     function openGuide() {
       guideModal.hidden = false;
+      if (window.GUIDE_MD) {
+        guideBody.innerHTML = mdToHtml(window.GUIDE_MD);
+        return;
+      }
       guideBody.textContent = 'Đang tải nội dung...';
       fetch('huong-dan-trinh-bay.md')
         .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
         .then(md => { guideBody.innerHTML = mdToHtml(md); })
         .catch(() => {
-          guideBody.innerHTML = '<p>Không tải được file hướng dẫn trực tiếp. Mở tại <a href="huong-dan-trinh-bay.md" target="_blank">huong-dan-trinh-bay.md</a>.</p>';
+          guideBody.innerHTML = '<p>Không tải được nội dung.</p>';
         });
     }
     function closeGuide() { guideModal.hidden = true; }
